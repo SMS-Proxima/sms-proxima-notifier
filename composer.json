@@ -1,0 +1,40 @@
+{
+    "name": "sms-proxima/notifier",
+    "type": "symfony-bridge",
+    "description": "Symfony Notifier Bridge for SMS Proxima — send SMS via the SMS Proxima API",
+    "keywords": ["sms", "notifier", "symfony", "proxima", "bridge"],
+    "homepage": "https://sms-proxima.com",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "SMS Proxima",
+            "email": "contact@sms-proxima.com",
+            "homepage": "https://sms-proxima.com"
+        }
+    ],
+    "require": {
+        "php": ">=8.1",
+        "sms-proxima/sdk": "^1.0",
+        "symfony/notifier": "^6.4 || ^7.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.0",
+        "symfony/http-client": "^6.4 || ^7.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Symfony\\Component\\Notifier\\Bridge\\SmsProxima\\": ""
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Symfony\\Component\\Notifier\\Bridge\\SmsProxima\\Tests\\": "Tests/"
+        }
+    },
+    "extra": {
+        "thanks": {
+            "name": "symfony/notifier",
+            "url": "https://github.com/symfony/notifier"
+        }
+    }
+}
